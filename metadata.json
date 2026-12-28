@@ -1,0 +1,6 @@
+{
+  "name": "SquareSprint",
+  "description": "Solo chess mouse trainer to drill dragging, clicking, and square accuracy across all pieces against the clock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
